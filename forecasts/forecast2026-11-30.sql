@@ -1,0 +1,25 @@
+-- created 2026-11-29 00:00:10.008780
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T00:00 Europe/London', 'Fog');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T01:00 Europe/London', 'Fog');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T02:00 Europe/London', 'Fog');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T03:00 Europe/London', 'Fog');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T04:00 Europe/London', 'Mist');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T05:00 Europe/London', 'Mist');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T06:00 Europe/London', 'Partly cloudy night');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T07:00 Europe/London', 'Partly cloudy night');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T08:00 Europe/London', 'Sunny intervals');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T09:00 Europe/London', 'Sunny intervals');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T10:00 Europe/London', 'Sunny intervals');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T11:00 Europe/London', 'Cloudy');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T12:00 Europe/London', 'Cloudy');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T13:00 Europe/London', 'Cloudy');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T14:00 Europe/London', 'Cloudy');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T15:00 Europe/London', 'Cloudy');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T16:00 Europe/London', 'Light rain');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T17:00 Europe/London', 'Light rain');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T18:00 Europe/London', 'Light rain');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T19:00 Europe/London', 'Light rain');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T20:00 Europe/London', 'Light rain');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T21:00 Europe/London', 'Light rain');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T22:00 Europe/London', 'Light rain');
+INSERT INTO forecasts (starttime, sky) VALUES ('2026-11-30T23:00 Europe/London', 'Light rain');
