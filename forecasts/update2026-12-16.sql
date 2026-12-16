@@ -12,3 +12,5 @@ UPDATE forecasts SET sky = 'Heavy rain' WHERE starttime = '2026-12-16T15:00 Euro
 UPDATE forecasts SET sky = 'Heavy rain' WHERE starttime = '2026-12-16T16:00 Europe/London'; 
 UPDATE forecasts SET sky = 'Light rain' WHERE starttime = '2026-12-16T19:00 Europe/London'; 
 UPDATE forecasts SET sky = 'Cloudy' WHERE starttime = '2026-12-16T20:00 Europe/London'; 
+UPDATE forecasts SET sky = 'Cloudy' WHERE starttime = '2026-12-16T21:00 Europe/London'; 
+UPDATE forecasts SET sky = 'Cloudy' WHERE starttime = '2026-12-16T22:00 Europe/London'; 
