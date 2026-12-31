@@ -1,17 +1,17 @@
--- created 2026-12-31 00:00:12.664495
-INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T00:00 Europe/London', 'Partly cloudy night');
-INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T01:00 Europe/London', 'Partly cloudy night');
-INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T02:00 Europe/London', 'Cloudy');
+-- created 2026-12-31 23:53:29.861264
+INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T00:00 Europe/London', 'Cloudy');
+INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T01:00 Europe/London', 'Cloudy');
+INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T02:00 Europe/London', 'Overcast');
 INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T03:00 Europe/London', 'Cloudy');
 INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T04:00 Europe/London', 'Cloudy');
-INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T05:00 Europe/London', 'Cloudy');
-INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T06:00 Europe/London', 'Light rain');
+INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T05:00 Europe/London', 'Light rain');
+INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T06:00 Europe/London', 'Heavy rain');
 INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T07:00 Europe/London', 'Heavy rain');
 INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T08:00 Europe/London', 'Heavy rain');
-INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T09:00 Europe/London', 'Heavy rain');
-INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T10:00 Europe/London', 'Heavy rain');
-INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T11:00 Europe/London', 'Heavy rain');
-INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T12:00 Europe/London', 'Light rain');
+INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T09:00 Europe/London', 'Sleet shower');
+INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T10:00 Europe/London', 'Sleet shower');
+INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T11:00 Europe/London', 'Sleet shower');
+INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T12:00 Europe/London', 'Sleet shower');
 INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T13:00 Europe/London', 'Light rain');
 INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T14:00 Europe/London', 'Cloudy');
 INSERT INTO forecasts (starttime, sky) VALUES ('2027-01-01T15:00 Europe/London', 'Sunny intervals');
